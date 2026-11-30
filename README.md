@@ -5,8 +5,8 @@
 ![Professional Photo](profile-photo.jpg)
 
 ## Contact Information
-- Email: ***
-- Phone: ***
+- Email: huu24001@uconn.edu
+- Phone: 9143278049
 - Location: Connecticut, USA
 - GitHub: [sophiasimoes](https://github.com/sophiasimoes)
 
